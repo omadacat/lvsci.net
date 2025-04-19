@@ -1,0 +1,40 @@
+body {
+    background: #000;
+    color: #0f0;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0 auto;
+    padding: 10px;
+    width: 80ch;
+    max-width: 100%;
+}
+
+pre {
+    white-space: pre; 
+    margin: 0;
+    padding: 0;
+    overflow-x: auto; 
+}
+
+p {
+    white-space: normal;
+    margin: 1em 0;
+    line-height: 1.2;
+}
+
+@media screen and (max-width: 640px) {
+    body {
+        width: 95%;
+        padding: 5px;
+    }   
+    pre {
+        font-size: 14px; 
+    }
+}
+
+a {
+    color: #0f0;
+    text-decoration: underline;
+}
+a:hover {
+    text-decoration: none;
+}

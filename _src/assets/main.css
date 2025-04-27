@@ -21,6 +21,43 @@ p {
     line-height: 1.2;
 }
 
+
+table {
+    font-size: 100%;
+}
+
+.listing {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1em 0;
+    border: 1px solid #0f0; /* Outer border */
+}
+
+.listing th,
+.listing td {
+    border-right: 1px solid #0f0; /* Vertical separators */
+    padding: 0.25em 1em;
+}
+
+.listing tr {
+    border-bottom: 1px solid #0f0; /* Horizontal separators */
+}
+
+.listing thead {
+    border-bottom: 2px solid #0f0; /* Header separator */
+}
+
+/* Last column cleanup */
+.listing td:last-child,
+.listing th:last-child {
+    border-right: 0;
+}
+
+/* Last row cleanup */
+.listing tr:last-child {
+    border-bottom: 0;
+}
+
 @media screen and (max-width: 640px) {
     body {
         width: 95%;

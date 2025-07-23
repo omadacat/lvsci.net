@@ -1,12 +1,13 @@
 plugins:
   - jekyll-admin
+  - jekyll-feed
 
 jekyll_admin:
   hidden_links:
-#    - posts
-#    - pages
-#    - staticfiles
+     - posts
+     - pages
+     - staticfiles
      - datafiles
-#    - configuration
+     - configuration
   homepage: "pages"
 

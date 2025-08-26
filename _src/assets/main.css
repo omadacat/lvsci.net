@@ -21,6 +21,14 @@ p {
     line-height: 1.2;
 }
 
+a {
+  color: #0f0;
+  text-decoration: underline;
+}
+a:hover {
+  text-decoration: none;
+}
+
 table {
     font-size: 100%;
 }
@@ -36,21 +44,21 @@ hr, .bar {
     border-collapse: collapse;
     width: 100%;
     margin: 1em 0;
-    border: 1px solid #0f0; /* Outer border */
+    border: 1px solid #0f0; 
 }
 
 .listing th,
 .listing td {
-    border-right: 1px solid #0f0; /* Vertical separators */
+    border-right: 1px solid #0f0; 
     padding: 0.25em 1em;
 }
 
 .listing tr {
-    border-bottom: 1px solid #0f0; /* Horizontal separators */
+    border-bottom: 1px solid #0f0; 
 }
 
 .listing thead {
-    border-bottom: 2px solid #0f0; /* Header separator */
+    border-bottom: 2px solid #0f0; 
 }
 
 .logo {
@@ -69,15 +77,19 @@ hr, .bar {
   padding: 5px;
   padding-left: 15px;
   border-radius: 3px;
+  border: 1px none rgb(0, 255, 0);
 }
 
-/* Last column cleanup */
+.bar a {
+  margin-right: 0.6em;
+	margin-left: 0.6em;
+}
+
 .listing td:last-child,
 .listing th:last-child {
     border-right: 0;
 }
 
-/* Last row cleanup */
 .listing tr:last-child {
     border-bottom: 0;
 }
@@ -221,7 +233,7 @@ hr, .bar {
 
 }
 
-@media screen and (max-width: 640px) {
+@media screen and (max-width: 600px) {
     body {
         width: 95%;
         padding: 5px;
@@ -229,12 +241,12 @@ hr, .bar {
     pre {
         font-size: 14px; 
     }
-}
-
-a {
-    color: #0f0;
-    text-decoration: underline;
-}
-a:hover {
-    text-decoration: none;
+    .bar {
+        float: none;
+  }
+    .bar a {
+      padding: 0.25rem;
+      display: block;
+      text-align: center;
+    }
 }

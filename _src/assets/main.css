@@ -25,6 +25,13 @@ table {
     font-size: 100%;
 }
 
+hr, .bar {
+  background: #005500;
+  color: #00bb00;
+  box-shadow: 2px 2px #003300;
+  margin-bottom: 2em;
+}
+
 .listing {
     border-collapse: collapse;
     width: 100%;
@@ -44,6 +51,24 @@ table {
 
 .listing thead {
     border-bottom: 2px solid #0f0; /* Header separator */
+}
+
+.logo {
+  display: inline-block;
+  text-align: left;
+  color: #00f769;
+  text-shadow: 
+      0px 0px 20px #0f0,
+      0px 0px 30px #0f0,
+      0px 0px 40px #0f0,
+      0px 0px 55px #0f0,
+      0px 0px 75px #0f0;
+}
+
+.bar {
+  padding: 5px;
+  padding-left: 15px;
+  border-radius: 3px;
 }
 
 /* Last column cleanup */

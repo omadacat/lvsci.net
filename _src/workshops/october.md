@@ -3,9 +3,9 @@ layout: page
 ---
 It's finally
 # HAlL0We3n Se4s0n
+<center><img src="/assets/img/halloween2025.png" style="width: 512px"></center>
 
 Weekly social and movie nights at Uncle Aldo's on thursday at around 7pm. Ending with a radio show on <a href="https://radio.lvsci.net">LVSCI Webradio</a>.
-
 ## Recommendations and Info
 The chairs and booths are slightly uncomfortable or tight. Having a pillow, blanket, or something to make it more comfortable is highly recommended. Unfortunately Uncle Aldo's is quite small, so if possible avoid bringing chairs and what that will take up large swaths of room. 
 
